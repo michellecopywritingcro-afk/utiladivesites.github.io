@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dive Collective</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root { --navy: #011627; --seafoam: #2ec4b6; --orange: #ff9f1c; --white: #fdfffc; --header-f: 'Fredoka', sans-serif; --body-f: 'Quicksand', sans-serif; }
+        body { background: var(--navy); color: white; font-family: var(--body-f); margin: 0; text-align: center; }
+        .navbar { display: flex; justify-content: space-between; padding: 15px 5%; background: rgba(1, 22, 39, 0.9); position: sticky; top: 0; z-index: 100; border-bottom: 2px solid rgba(46,196,182,0.2); align-items: center; }
+        .brand { font-family: var(--header-f); font-weight: 700; font-size: 1.4rem; }
+        .brand span { color: var(--seafoam); }
+        .hero { padding: 60px 20px; background: radial-gradient(circle at top, #0b3d59, var(--navy)); }
+        .hero h1 { font-family: var(--header-f); font-size: clamp(2.5rem, 6vw, 4rem); margin: 0; }
+        .quick-jump { margin: 20px auto; max-width: 400px; padding: 30px; background: rgba(255,255,255,0.05); border-radius: 40px; border: 2px dashed var(--seafoam); }
+        select { width: 100%; padding: 15px; border-radius: 20px; background: var(--navy); color: white; border: 2px solid var(--seafoam); font-family: var(--body-f); font-size: 1.1rem; }
+        .btn-main-map { display: inline-block; background: var(--seafoam); color: var(--navy); padding: 20px 45px; border-radius: 60px; text-decoration: none; font-family: var(--header-f); font-weight: 700; font-size: 1.3rem; margin-top: 20px; box-shadow: 0 0 30px rgba(46, 196, 182, 0.4); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; padding: 40px 8%; }
+        .card { background: #011f35; padding: 35px; border-radius: 45px; border: 1px solid rgba(255,255,255,0.05); }
+        .coffee-text { color: var(--seafoam); text-decoration: none; display: block; padding: 40px; font-family: var(--header-f); animation: float 3s infinite; }
+        @keyframes float { 0%, 100% {transform: translateY(0);} 50% {transform: translateY(-10px);} }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="brand">THE DIVE <span>COLLECTIVE</span> 🫧</div>
+    </nav>
+    <header class="hero">
+        <h1>The Ocean Awaits.</h1>
+        <div class="quick-jump">
+            <p>Quick Jump to Dive Sites:</p>
+            <select onchange="window.location.href='utila.html?site='+this.value">
+                <option value="">-- Choose a Site --</option>
+                <option value="maze">The Maze</option>
+                <option value="halliburton">Halliburton Wreck</option>
+                <option value="blackhills">Black Hills</option>
+            </select>
+        </div>
+        <a href="utila.html" class="btn-main-map">📍 View Full Interactive Map</a>
+    </header>
+    <div class="grid">
+        <div class="card"><h3>Dive Gear</h3><p>Essential BCDs & Regs.</p></div>
+        <div class="card"><h3>Kids Corner</h3><p>Junior diver fun.</p></div>
+        <div class="card"><h3>Gifts</h3><p>Logbooks & Treasures.</p></div>
+    </div>
+    <a href="#" class="coffee-text">☕ Keep us bubbling... buy the team a coffee</a>
+</body>
+</html>
