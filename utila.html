@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utila Dive Live</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root { --navy: #011627; --seafoam: #2ec4b6; --orange: #ff9f1c; }
+        body { background: var(--navy); color: white; font-family: 'Quicksand', sans-serif; margin: 0; text-align: center; }
+        .app-nav { display: flex; justify-content: space-between; padding: 15px 20px; background: #011f35; border-bottom: 2px solid var(--seafoam); }
+        .map-frame { position: relative; padding-bottom: 100%; height: 0; border-radius: 40px; overflow: hidden; border: 4px solid var(--seafoam); margin: 20px; }
+        .map-frame iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        .btn-report { background: var(--orange); color: var(--navy); border: none; padding: 15px; border-radius: 50px; font-weight: 700; width: 90%; margin-top: 20px; font-family: 'Fredoka'; }
+    </style>
+</head>
+<body>
+    <nav class="app-nav">
+        <div style="font-family:Fredoka; font-weight:700;">UTILA DIVE LIVE 🤿</div>
+        <a href="index.html" style="text-decoration:none">🏠 Home</a>
+    </nav>
+    <div class="map-frame">
+        <iframe src="https://www.google.com"></iframe>
+    </div>
+    <button class="btn-report">📢 Submit Site Report</button>
+</body>
+</html>
